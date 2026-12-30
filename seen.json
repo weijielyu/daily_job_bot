@@ -958,5 +958,37 @@
   "first_seen": "2026-12-29",
   "fit": 2,
   "category": "Startup"
+ },
+ "7d08444f143fea1c": {
+  "company": "ByteDance (PICO)",
+  "title": "Research Scientist, 3D/4D Reconstruction/Generation, PICO",
+  "url": "https://joinbytedance.com/search/7649820936161773829",
+  "first_seen": "2026-12-30",
+  "fit": 4,
+  "category": "Big Tech"
+ },
+ "e4dfb1d44bd513a4": {
+  "company": "Tera AI",
+  "title": "Research Scientist — 3D Reconstruction & Spatial AI",
+  "url": "https://jobs.ashbyhq.com/tera-ai/be619a75-ce91-4ce8-9ff4-3902ed2e49a0",
+  "first_seen": "2026-12-30",
+  "fit": 4,
+  "category": "Startup"
+ },
+ "10380dab269aae7e": {
+  "company": "ByteDance (PICO)",
+  "title": "Research Scientist, Computational Imaging Graduate (Pico), 2027 Start (PhD), PICO Lab",
+  "url": "https://joinbytedance.com/search/7665836153219959093",
+  "first_seen": "2026-12-30",
+  "fit": 3,
+  "category": "Big Tech"
+ },
+ "7823de8e87b66899": {
+  "company": "Netflix",
+  "title": "Creative Tech Researcher 5",
+  "url": "https://explore.jobs.netflix.net/careers/job/790319953147",
+  "first_seen": "2026-12-30",
+  "fit": 3,
+  "category": "Big Tech"
  }
 }
