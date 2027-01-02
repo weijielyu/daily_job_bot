@@ -1014,5 +1014,37 @@
   "first_seen": "2027-01-01",
   "fit": 2,
   "category": "Big Tech"
+ },
+ "a91ed32af57d3ce1": {
+  "company": "ByteDance Seed",
+  "title": "Research Scientist Graduate (Seed Model - Multimodal Interaction & World Model) - 2027 Start",
+  "url": "https://joinbytedance.com/search/7623545710681016581",
+  "first_seen": "2027-01-02",
+  "fit": 3,
+  "category": "Big Tech"
+ },
+ "41ccdc2f10842f8f": {
+  "company": "NVIDIA",
+  "title": "Senior Cosmos Research Scientist, Agentic AI for 3D and Robotics",
+  "url": "https://jobs.nvidia.com/careers/job/893398957797",
+  "first_seen": "2027-01-02",
+  "fit": 3,
+  "category": "Big Tech"
+ },
+ "65682ac03a91ce9d": {
+  "company": "Miris",
+  "title": "Applied Researcher (Senior+)",
+  "url": "https://job-boards.greenhouse.io/miris/jobs/4485406009",
+  "first_seen": "2027-01-02",
+  "fit": 3,
+  "category": "Startup"
+ },
+ "10300d5eee8e8440": {
+  "company": "Basis Research Institute",
+  "title": "Research Scientist, World Models",
+  "url": "https://jobs.ashbyhq.com/basis-research/a1feef01-9226-4041-ba05-486b596c54c3",
+  "first_seen": "2027-01-02",
+  "fit": 2,
+  "category": "Other"
  }
 }
